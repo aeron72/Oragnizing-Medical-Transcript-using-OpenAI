@@ -1,0 +1,1 @@
+# Oragnizing-Medical-Transcript-using-OpenAI
